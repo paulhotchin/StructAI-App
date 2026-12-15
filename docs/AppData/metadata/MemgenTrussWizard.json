@@ -1,0 +1,32 @@
+{
+    "Steps": [
+        {
+            "id": "Details",
+            "Name": "Truss Details",
+            "Description": "Mark, description, type and material.",
+            "RequiresSaveButton": true,
+            "Fields": []
+        },
+        {
+            "id": "Geometry",
+            "Name": "Geometry Data",
+            "Description": "Geometry data (mm).",
+            "RequiresSaveButton": true,
+            "Fields": []
+        },
+        {
+            "id": "Loading",
+            "Name": "Loading Data",
+            "Description": "Loading data (kN/m).",
+            "RequiresSaveButton": true,
+            "Fields": []
+        },
+        {
+            "id": "Review",
+            "Name": "Review",
+            "Description": "Review the truss and download the MGD file.",
+            "RequiresSaveButton": false,
+            "Fields": []
+        }
+    ]
+}

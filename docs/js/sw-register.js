@@ -22,6 +22,12 @@
         }
     }
 
+    self.addEventListener('message', event => {
+        if (event.data && event.data.type === 'SKIP_WAITING') {
+            self.skipWaiting();
+        }
+    });
+
     function button(text, primary) {
         const b = document.createElement('button');
         b.type = 'button';

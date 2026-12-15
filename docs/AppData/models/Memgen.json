@@ -1,0 +1,31 @@
+{
+  "Version": 5,
+  "FileName": "job.mgd",
+  "XSpace": 5000,
+  "YSpace": 2000,
+  "Beams": [],
+  "Columns": [],
+  "Purlins": [],
+  "Trusses": [
+    {
+      "Mark": "T1",
+      "Description": "",
+      "TrussType": 4,
+      "Material": 3,
+      "Span": 0,
+      "Depth": 0,
+      "Slope": 0,
+      "ColumnHeight": 0,
+      "EndSlopeUp": false,
+      "BottomChordElements": 2,
+      "HalfSpaceNodes": false,
+      "DeadLoadTop": 0,
+      "DeadLoadBottom": 0,
+      "LiveLoadTop": 0,
+      "LiveLoadBottom": 0,
+      "WindUp": 0,
+      "WindDown": 0
+    }
+  ],
+  "Connections": []
+}

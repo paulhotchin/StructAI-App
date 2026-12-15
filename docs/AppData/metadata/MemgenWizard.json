@@ -1,0 +1,46 @@
+{
+    "Steps": [
+        {
+            "id": "JobControl",
+            "Name": "Job Control Information",
+            "Description": "Number of members and multiple member spacing.",
+            "RequiresSaveButton": true,
+            "Fields": []
+        },
+        {
+            "id": "Beams",
+            "Name": "Beams",
+            "Description": "Beam design data.",
+            "RequiresSaveButton": true,
+            "Fields": []
+        },
+        {
+            "id": "Columns",
+            "Name": "Columns",
+            "Description": "Column design data.",
+            "RequiresSaveButton": true,
+            "Fields": []
+        },
+        {
+            "id": "Purlins",
+            "Name": "Purlins",
+            "Description": "Purlin design data.",
+            "RequiresSaveButton": true,
+            "Fields": []
+        },
+        {
+            "id": "Trusses",
+            "Name": "Trusses",
+            "Description": "Truss design data.",
+            "RequiresSaveButton": true,
+            "Fields": []
+        },
+        {
+            "id": "Review",
+            "Name": "Review",
+            "Description": "Review the job and download the MGD file.",
+            "RequiresSaveButton": false,
+            "Fields": []
+        }
+    ]
+}
