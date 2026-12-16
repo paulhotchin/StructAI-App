@@ -209,7 +209,7 @@
       "url": "_framework\/System.wasm"
     },
     {
-      "hash": "sha256-YqsFeP0GtJHO7ETsAn9kybfVj21ZD1oE5LDF74kV\/Rw=",
+      "hash": "sha256-5zbzpR+p6YGF5oBFZHlJPSs09csJsaotTKAZMaaUJoA=",
       "url": "AppData\/metadata\/AppSettings.json"
     },
     {
@@ -349,5 +349,5 @@
       "url": "sample-data\/weather.json"
     }
   ],
-  "version": "PsLnSmPO"
+  "version": "m9Z820N8"
 };
