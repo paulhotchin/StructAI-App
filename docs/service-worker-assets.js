@@ -325,7 +325,7 @@
       "url": "icon-512.png"
     },
     {
-      "hash": "sha256-fk+yjOXeNYRvpj0n1uq0BUdr1Y5fp\/uEpXVP74QyFZQ=",
+      "hash": "sha256-PTH84bx49QJzImZE4vpqoyagaKEngIwwhMllArZzLVg=",
       "url": "index.html"
     },
     {
@@ -349,5 +349,5 @@
       "url": "sample-data\/weather.json"
     }
   ],
-  "version": "CjeJ4q1B"
+  "version": "PsLnSmPO"
 };
