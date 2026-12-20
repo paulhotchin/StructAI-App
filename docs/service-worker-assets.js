@@ -209,7 +209,7 @@
       "url": "_framework\/System.wasm"
     },
     {
-      "hash": "sha256-l9VCQ1Tk+PyfQ+QW4PJsRGgbItqYI5qrYCl7Ib\/DQr0=",
+      "hash": "sha256-t8\/WbrRnDmYi2HgO7rTLe+UwESbzCmyJK+3O1WhFjT0=",
       "url": "AppData\/metadata\/AppSettings.json"
     },
     {
@@ -353,5 +353,5 @@
       "url": "sample-data\/weather.json"
     }
   ],
-  "version": "ZRJnT8kz"
+  "version": "F9v\/GLap"
 };
