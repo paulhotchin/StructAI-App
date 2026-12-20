@@ -5,12 +5,9 @@ $appName     = "StructAI-App"
 $id          = "paulhotchin-StructAI-App"
 $accountName = "paulhotchin"
 $reposName   = "StructAI-App"
-
-# Paths
 $srcRoot   = "E:\work\TQ\Kepler\StructAI\StructAI.App"
 $reposRoot = "E:\work\TQ\Repos"
 $tempRoot  = "E:\work\TQ\TempRepos"
-
 $publish = "$tempRoot\$id\wwwroot"
 $deploy  = "$srcRoot\wwwroot.deploy.$id"
 $docs    = "$reposRoot\$accountName-$reposName\docs"
@@ -37,6 +34,5 @@ git commit -m "Auto-deploy $appName ($id)"
 git push
 
 cd "$srcRoot"
-
 Write-Host "=== Deployment complete ==="
 Write-Host "Open: https://$accountName.github.io/$reposName"

@@ -1,4 +1,4 @@
-/* E:\work\TQ\Kepler\StructAI\StructAI.App\wwwroot\css\app.css */
+/* StructAI\StructAI.App\wwwroot\css\app.css */
 html,
 body {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
@@ -113,12 +113,12 @@ code {
 
 /* --- TOP ACTION BAR --- */
 .top-action-bar {
-    position: fixed;
+    position: relative;
+    /*position: fixed;*/
     top: 56px;
     left: 0;
     right: 0;
     height: var(--top-action-bar-height);
-
     background: #ffffff !important;
     /* <-- FORCE opaque */
     backdrop-filter: blur(8px) !important;
@@ -126,13 +126,14 @@ code {
     /* Edge + iOS */
 
     border-bottom: 1px solid #ddd !important;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 0 16px;
-
     z-index: 1000;
+}
+
+.top-action-bar {
 }
 
 .page-title {

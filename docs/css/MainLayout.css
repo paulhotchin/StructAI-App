@@ -1,4 +1,4 @@
-/* E:\work\TQ\Kepler\StructAI\StructAI.App\wwwroot\css\MainLayout.css */
+/* StructAI\StructAI.App\wwwroot\css\MainLayout.css */
 :root {
     --structai-css-version: "CSS v1.6";
     /* 100vh includes the phone browser bars; dvh is the visible height */
@@ -38,20 +38,19 @@
     justify-content: space-between;
 }
 
+.menu-bar-inner .current-context {
+    font-size: .75rem;
+    font-weight: 400;
+}
+
+.menu-bar-inner .current-context span {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
 .app-title {
     font-size: 1.25rem;
     font-weight: 600;
-}
-
-.css-version {
-    color: #b8b8b8;
-    font-size: 0.72rem;
-    font-weight: 400;
-    margin-left: 0.5rem;
-}
-
-.css-version::after {
-    content: var(--structai-css-version);
 }
 
 .navbar-toggler {
@@ -129,11 +128,176 @@
     z-index: 2500;
 }
 
-.desktop-title-bar .css-version {
-    position: absolute;
-    right: 1rem;
-    top: 1.05rem;
+.desktop-title-bar {
+    display: flex;
+    align-items: center;
 }
+
+.desktop-title-bar .current-context {
+    margin-left: auto;
+    padding-left: 1.5rem;
+    font-size: .8rem;
+    font-weight: 400;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
+}
+
+.desktop-title-bar .current-context span {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+.desktop-title-bar .cc-none {
+    opacity: .55;
+}
+
+.desktop-title-bar .cc-sep {
+    margin: 0 .4rem;
+    opacity: .5;
+}
+
+/* ---- Indicator in the title / menu bars (dark bars: light text) ---- */
+.job-indicator {
+    display: inline-flex;
+    align-items: baseline;
+    gap: .4rem;
+    margin-left: auto;
+    margin-right: .5rem;
+    min-width: 0;
+    padding: .25rem .6rem;
+    border-radius: 1rem;
+    background: transparent;
+    color: inherit;
+    border: 1px solid rgba(255,255,255,.55);
+    font-size: .9rem;
+    line-height: 1.2;
+}
+
+.job-indicator-label {
+    opacity: .7;
+    font-size: .75rem;
+    text-transform: uppercase;
+}
+
+.job-indicator-id {
+    font-weight: 600;
+    max-width: 12rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.job-indicator.none .job-indicator-id {
+    font-weight: 400;
+    opacity: .8;
+}
+
+@media (max-width: 575.98px) {
+    .job-indicator-id {
+        max-width: 7.5rem;
+    }
+}
+
+/* ---- Dialog ---- */
+.job-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(0,0,0,.45);
+}
+
+.job-dialog {
+    width: 100%;
+    max-width: 28rem;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #fff;
+    color: #212529;
+    border-radius: .75rem;
+    padding: 1.25rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+    .job-dialog h3 {
+        font-size: 1.15rem;
+        margin: 0 0 1rem;
+    }
+
+    .job-dialog .form-control {
+        font-size: 1rem;
+        min-height: 2.75rem;
+    }
+/* 16px+ stops iOS zoom-on-focus */
+.job-error {
+    color: #b00020;
+    font-size: .85rem;
+    margin-top: .35rem;
+}
+
+.job-recent-label {
+    margin: 1rem 0 .4rem;
+    font-size: .8rem;
+    text-transform: uppercase;
+    opacity: .65;
+}
+
+.job-recent {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.job-chip {
+    min-height: 2.75rem;
+    padding: 0 1rem;
+    border-radius: 1.4rem;
+    border: 1px solid #b8c2d4;
+    background: #f4f6fa;
+    color: inherit;
+    font-size: .95rem;
+}
+
+    .job-chip.current {
+        background: #03173d;
+        border-color: #03173d;
+        color: #fff;
+    }
+
+.job-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: 1.25rem;
+}
+
+    .job-actions .btn {
+        min-height: 2.75rem;
+        flex: 1 1 8rem;
+    }
+
+    .job-actions .btn-link {
+        flex: 1 1 100%;
+    }
+
+/* Phones: anchor to the top so the on-screen keyboard can't cover the dialog */
+@media (max-width: 575.98px) {
+    .job-backdrop {
+        align-items: flex-start;
+        padding: .75rem;
+    }
+
+    .job-dialog {
+        max-height: calc(100vh - 1.5rem);
+    }
+}
+
+
 
 /* ============================
    DESKTOP SIDEBAR
