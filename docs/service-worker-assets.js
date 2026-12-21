@@ -25,7 +25,7 @@
       "url": "_framework\/icudt_no_CJK.dat"
     },
     {
-      "hash": "sha256-Pm6baQnuoLzhpfin4zLoD7Qz4lsFQCz38aLRrqJLcG8=",
+      "hash": "sha256-2Y7gwpsWVoVW7ms\/MNeUcSa6I8GSq45N4aY061vKEsc=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -89,7 +89,7 @@
       "url": "_framework\/Microsoft.Extensions.Primitives.wasm"
     },
     {
-      "hash": "sha256-nYrEYQ1dqF85GrGxQ7p5fpxzKVGldBGd629SVOGNKMQ=",
+      "hash": "sha256-+s5HJVynbOuZxW99akXUB5zLNdDskb1Q8cXbFut5k+M=",
       "url": "_framework\/Microsoft.JSInterop.wasm"
     },
     {
@@ -97,7 +97,7 @@
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-+Fgk5XmqATRyG1nnmA8hmxLsBevMOKcVI6zHpqIE7qg=",
+      "hash": "sha256-2nwZHysW4Wdlf2NLV0njacSEE4RQf8RUeYfljF\/QFb4=",
       "url": "_framework\/StructAI.wasm"
     },
     {
@@ -145,7 +145,7 @@
       "url": "_framework\/System.Linq.Expressions.wasm"
     },
     {
-      "hash": "sha256-yU0RRWoDWG8FoyN2stefvU8wyDuwiIo53nd15wYslr0=",
+      "hash": "sha256-RUES8AvOcq1gRIdz+MEt11HWCQ5RKqhzQKC226Av9oA=",
       "url": "_framework\/System.Linq.wasm"
     },
     {
@@ -169,7 +169,7 @@
       "url": "_framework\/System.ObjectModel.wasm"
     },
     {
-      "hash": "sha256-Yph5fWP9ziZbf8qN3E4tyu5Hwgy7KSnIA8KRCuupdHM=",
+      "hash": "sha256-N82AaFNIOhmqYwPLFYr7QtfRlfXJVvjohpguiMuGkAM=",
       "url": "_framework\/System.Private.CoreLib.wasm"
     },
     {
@@ -185,7 +185,7 @@
       "url": "_framework\/System.Runtime.Serialization.Primitives.wasm"
     },
     {
-      "hash": "sha256-AvY8d9Spa5KwLnni62Q9S0S3z6dB14fhjPCa5sqedso=",
+      "hash": "sha256-olQb4FaVHtcZ+QhEk6qsrbDx3LEgK4+HnwCIuw2NgCU=",
       "url": "_framework\/System.Runtime.wasm"
     },
     {
@@ -201,7 +201,7 @@
       "url": "_framework\/System.Text.RegularExpressions.wasm"
     },
     {
-      "hash": "sha256-medqqBt8825BPEPh9uQqKMCjjUXqac0pKY0iWX2DMp4=",
+      "hash": "sha256-B3W\/5d7CbkVflXp7P0AQccxX3PGc1QBMVsOWFmnzUEM=",
       "url": "_framework\/System.Threading.wasm"
     },
     {
@@ -329,6 +329,10 @@
       "url": "index.html"
     },
     {
+      "hash": "sha256-cbMi0d1t+RCqPgaUfcEdpd\/ZxMiDhfAZsxgDRs6vJ90=",
+      "url": "js\/dataFolder.js"
+    },
+    {
       "hash": "sha256-dlwAN86U83+PKsd+vkPpWQ6hrdk9c5A4uFArDc7Bvno=",
       "url": "js\/storage.js"
     },
@@ -353,5 +357,5 @@
       "url": "sample-data\/weather.json"
     }
   ],
-  "version": "F9v\/GLap"
+  "version": "PXeqDY3+"
 };
