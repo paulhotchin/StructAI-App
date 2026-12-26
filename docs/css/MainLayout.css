@@ -158,147 +158,6 @@
     opacity: .5;
 }
 
-/* ---- Indicator in the title / menu bars (dark bars: light text) ---- */
-.job-indicator {
-    display: inline-flex;
-    align-items: baseline;
-    gap: .4rem;
-    margin-left: auto;
-    margin-right: .5rem;
-    min-width: 0;
-    padding: .25rem .6rem;
-    border-radius: 1rem;
-    background: transparent;
-    color: inherit;
-    border: 1px solid rgba(255,255,255,.55);
-    font-size: .9rem;
-    line-height: 1.2;
-}
-
-.job-indicator-label {
-    opacity: .7;
-    font-size: .75rem;
-    text-transform: uppercase;
-}
-
-.job-indicator-id {
-    font-weight: 600;
-    max-width: 12rem;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-}
-
-.job-indicator.none .job-indicator-id {
-    font-weight: 400;
-    opacity: .8;
-}
-
-@media (max-width: 575.98px) {
-    .job-indicator-id {
-        max-width: 7.5rem;
-    }
-}
-
-/* ---- Dialog ---- */
-.job-backdrop {
-    position: fixed;
-    inset: 0;
-    z-index: 2000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 1rem;
-    background: rgba(0,0,0,.45);
-}
-
-.job-dialog {
-    width: 100%;
-    max-width: 28rem;
-    max-height: 90vh;
-    overflow-y: auto;
-    background: #fff;
-    color: #212529;
-    border-radius: .75rem;
-    padding: 1.25rem;
-    box-shadow: 0 10px 30px rgba(0,0,0,.35);
-}
-
-    .job-dialog h3 {
-        font-size: 1.15rem;
-        margin: 0 0 1rem;
-    }
-
-    .job-dialog .form-control {
-        font-size: 1rem;
-        min-height: 2.75rem;
-    }
-/* 16px+ stops iOS zoom-on-focus */
-.job-error {
-    color: #b00020;
-    font-size: .85rem;
-    margin-top: .35rem;
-}
-
-.job-recent-label {
-    margin: 1rem 0 .4rem;
-    font-size: .8rem;
-    text-transform: uppercase;
-    opacity: .65;
-}
-
-.job-recent {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .5rem;
-}
-
-.job-chip {
-    min-height: 2.75rem;
-    padding: 0 1rem;
-    border-radius: 1.4rem;
-    border: 1px solid #b8c2d4;
-    background: #f4f6fa;
-    color: inherit;
-    font-size: .95rem;
-}
-
-    .job-chip.current {
-        background: #03173d;
-        border-color: #03173d;
-        color: #fff;
-    }
-
-.job-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .5rem;
-    margin-top: 1.25rem;
-}
-
-    .job-actions .btn {
-        min-height: 2.75rem;
-        flex: 1 1 8rem;
-    }
-
-    .job-actions .btn-link {
-        flex: 1 1 100%;
-    }
-
-/* Phones: anchor to the top so the on-screen keyboard can't cover the dialog */
-@media (max-width: 575.98px) {
-    .job-backdrop {
-        align-items: flex-start;
-        padding: .75rem;
-    }
-
-    .job-dialog {
-        max-height: calc(100vh - 1.5rem);
-    }
-}
-
-
-
 /* ============================
    DESKTOP SIDEBAR
    ============================ */
@@ -345,17 +204,12 @@
     position: relative;
     overflow-y: auto;
     overflow-x: hidden;
-
-    height: calc(
-        var(--app-vh) - var(--menu-bar-height) - var(--top-action-bar-height) - var(--bottom-action-bar-height)
-    );
-
-    margin-top: calc(var(--menu-bar-height) + var(--top-action-bar-height));
+    height: calc( var(--app-vh) - var(--menu-bar-height) - var(--top-action-bar-height) - var(--bottom-action-bar-height) );
+    /*margin-top: calc(var(--menu-bar-height) + var(--top-action-bar-height));*/
+    margin-top: var(--top-action-bar-height);
     margin-bottom: var(--bottom-action-bar-height);
-
     padding-left: 1rem;
     padding-right: 1rem;
-
     box-sizing: border-box;
 }
 
@@ -399,15 +253,13 @@
        ============================ */
 
     .wizard-scroll {
-        height: calc(
-            var(--app-vh) 
-            - var(--menu-bar-height)
-            - var(--top-action-bar-height)
-            - var(--bottom-action-bar-height)
-        );
-
-        margin-top: var(--top-action-bar-height);
+        height: calc( var(--app-vh) - var(--menu-bar-height) - var(--top-action-bar-height) - var(--bottom-action-bar-height) );
+        /*margin-top: var(--top-action-bar-height);*/
         margin-bottom: var(--bottom-action-bar-height);
+
+        @media (max-width: 769px) {
+            margin-top: 0;
+        }
     }
 }
 
@@ -415,10 +267,6 @@
 
     .menu-bar {
         display: none;
-    }
-
-    .top-action-bar {
-        left: var(--sidebar-width);
     }
 
     .bottom-action-bar {

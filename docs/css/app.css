@@ -116,6 +116,11 @@ code {
     position: relative;
     /*position: fixed;*/
     top: 56px;
+
+    @media (max-width: 769px) {
+        top: 0;
+    }
+
     left: 0;
     right: 0;
     height: var(--top-action-bar-height);

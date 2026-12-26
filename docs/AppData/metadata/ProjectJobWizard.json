@@ -1,0 +1,25 @@
+{
+    "Steps": [
+        {
+            "id": "Site",
+            "Name": "Site",
+            "Description": "Choose the data folder and the Site, or create a new Site.",
+            "RequiresSaveButton": false,
+            "Fields": []
+        },
+        {
+            "id": "Project",
+            "Name": "Project",
+            "Description": "Choose a Project in this Site, or create a new one.",
+            "RequiresSaveButton": false,
+            "Fields": []
+        },
+        {
+            "id": "Job",
+            "Name": "Job",
+            "Description": "Choose a Job in this Project, or create a new one.",
+            "RequiresSaveButton": false,
+            "Fields": []
+        }
+    ]
+}
