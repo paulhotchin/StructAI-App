@@ -1,0 +1,37 @@
+/* /Pages/Hframe/HframeSteps.razor.rz.scp.css */
+/* StructAI.App/Pages/Hframe/HframeSteps.razor.css */
+
+.hframe-grid[b-xvlen5zui7] {
+    max-height: 400px;
+    overflow-y: auto;
+    overflow-x: auto;
+}
+
+.hframe-grid[b-xvlen5zui7]  thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background-color: var(--bs-body-bg);
+}
+
+.hframe-grid[b-xvlen5zui7]  td,
+.hframe-grid[b-xvlen5zui7]  th {
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.hframe-grid[b-xvlen5zui7]  .form-control,
+.hframe-grid[b-xvlen5zui7]  .form-select {
+    min-width: 90px;
+}
+
+/* Consistent compact Add buttons */
+.hframe-add-btn[b-xvlen5zui7] {
+    display: inline-block;
+    width: auto;
+    align-self: flex-start;
+    margin-top: 0.5rem;
+    margin-bottom: 0.75rem;
+    padding: 0.25rem 0.75rem;
+    white-space: nowrap;
+}

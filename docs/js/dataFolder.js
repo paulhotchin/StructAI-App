@@ -160,3 +160,26 @@ export async function copy(from, to) {
   const w = await (await td.getFileHandle(tn, { create: true })).createWritable();
   await w.write(file); await w.close();
 }
+
+// "Save As" that starts in the folder holding `path`. Returns the saved file name, null if cancelled.
+export async function saveAs(path, text) {
+  const a = parts(path); const name = a.pop();
+  const d = await dir(a.join('/'), true);
+  if ('showSaveFilePicker' in window) {
+    try {
+      const h = await window.showSaveFilePicker({
+        suggestedName: name, startIn: d,
+        types: [{ description: 'MGD file', accept: { 'text/plain': ['.mgd'] } }]
+      });
+      const w = await h.createWritable(); await w.write(text); await w.close();
+      return h.name;
+    } catch (e) {
+      if (e && e.name === 'AbortError') return null;
+      // browser-storage folder (or no picker): fall through to a normal download
+    }
+  }
+  const url = URL.createObjectURL(new Blob([text], { type: 'text/plain' }));
+  const el = document.createElement('a'); el.href = url; el.download = name;
+  document.body.appendChild(el); el.click(); el.remove(); URL.revokeObjectURL(url);
+  return name;
+}

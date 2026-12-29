@@ -1,0 +1,34 @@
+{
+  "FileName": "",
+  "FrameType": 5,
+  "AnalysisMode": 0,
+  "MaxIterations": 0,
+  "ConvergenceFactor": 0,
+  "EulerOption": 0,
+  "AngleAxis": 1,
+  "Units": [],
+  "Nodes": [],
+  "Materials": [],
+  "Sections": [],
+  "Elements": [],
+  "Boundaries": [],
+  "NodeLoads": [],
+  "ElementLoads": [],
+  "LoadClasses": [],
+  "LoadCases": [],
+  "Advanced": {
+    "Offsets": [],
+    "ShearStiffnesses": [],
+    "LackOfFits": [],
+    "TemperatureDifferences": [],
+    "MasterNodes": [],
+    "LoadCaseOptions": [],
+    "Modal": {
+      "ModeCount": 0,
+      "XFactor": 0,
+      "YFactor": 0,
+      "ZFactor": 0,
+      "Masses": []
+    }
+  }
+}

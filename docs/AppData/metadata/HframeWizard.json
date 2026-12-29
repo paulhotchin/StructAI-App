@@ -1,0 +1,88 @@
+{
+  "Steps": [
+    {
+      "id": "General",
+      "Name": "General Parameters",
+      "Description": "Structure type, analysis settings and units.",
+      "RequiresSaveButton": true,
+      "Fields": []
+    },
+    {
+      "id": "Nodes",
+      "Name": "Node Coordinates",
+      "Description": "Enter and edit node coordinates.",
+      "RequiresSaveButton": true,
+      "Fields": []
+    },
+    {
+      "id": "Materials",
+      "Name": "Material Properties",
+      "Description": "Elastic properties, density and thermal expansion.",
+      "RequiresSaveButton": true,
+      "Fields": []
+    },
+    {
+      "id": "Sections",
+      "Name": "Cross Section Properties",
+      "Description": "Area, second moments of area and torsional properties.",
+      "RequiresSaveButton": true,
+      "Fields": []
+    },
+    {
+      "id": "Elements",
+      "Name": "Element Connectivity",
+      "Description": "Member connectivity, sections, materials and releases.",
+      "RequiresSaveButton": true,
+      "Fields": []
+    },
+    {
+      "id": "Boundaries",
+      "Name": "Boundary Conditions",
+      "Description": "Supports, restraints, imposed displacements and springs.",
+      "RequiresSaveButton": true,
+      "Fields": []
+    },
+    {
+      "id": "NodeLoads",
+      "Name": "Node Loads",
+      "Description": "Nodal forces and moments.",
+      "RequiresSaveButton": true,
+      "Fields": []
+    },
+    {
+      "id": "ElementLoads",
+      "Name": "Element Loads",
+      "Description": "Distributed and concentrated member loads.",
+      "RequiresSaveButton": true,
+      "Fields": []
+    },
+    {
+      "id": "LoadClasses",
+      "Name": "Load Classes",
+      "Description": "Define load classifications.",
+      "RequiresSaveButton": true,
+      "Fields": []
+    },
+    {
+      "id": "LoadCases",
+      "Name": "Load Cases",
+      "Description": "Load factors, combinations and analysis options.",
+      "RequiresSaveButton": true,
+      "Fields": []
+    },
+    {
+      "id": "Advanced",
+      "Name": "Advanced Analysis",
+      "Description": "Shear deformation, lack of fit, temperature and other advanced settings.",
+      "RequiresSaveButton": true,
+      "Fields": []
+    },
+    {
+      "id": "Review",
+      "Name": "Review",
+      "Description": "Review and save the HFRAME model.",
+      "RequiresSaveButton": false,
+      "Fields": []
+    }
+  ]
+}

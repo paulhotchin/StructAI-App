@@ -1,6 +1,7 @@
 {
   "Wizards": [
     "memgen",
+    "hframe",
     "ground-floor",
     "site-geometry",
     "house-geometry",

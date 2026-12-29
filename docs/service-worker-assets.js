@@ -25,7 +25,7 @@
       "url": "_framework\/icudt_no_CJK.dat"
     },
     {
-      "hash": "sha256-tl5rFNSvsdtjmovBa8NDi2al8JA5zuRIdQzHCviNfEg=",
+      "hash": "sha256-eudVVcCsaEx93StF3ZxmIxpGa7Jnwgp2+puyES2ISTA=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -33,7 +33,7 @@
       "url": "_framework\/dotnet.native.8.0.34.hge0b995bf.js"
     },
     {
-      "hash": "sha256-90FFl2sh6WwcWv457g8x5QJ0Rmn3uGUFrz8Z4Ve8Z3M=",
+      "hash": "sha256-5byvjNiQ7Q7K5pDk7mzdfvikcF3Vagkyf8NFEafXJmU=",
       "url": "_framework\/dotnet.native.wasm"
     },
     {
@@ -45,7 +45,7 @@
       "url": "_framework\/Microsoft.AspNetCore.Components.wasm"
     },
     {
-      "hash": "sha256-QLHXzhmt46OLtP\/X7jLbTu59FXdDByj+PPS0fnKFY7E=",
+      "hash": "sha256-sMbzFyTU2avGgxhHDL\/PBAa1eveogIGus9DFXur0\/yU=",
       "url": "_framework\/Microsoft.AspNetCore.Components.Web.wasm"
     },
     {
@@ -97,7 +97,7 @@
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-TuKAWC0TfQJfpUmCS+26kvTwnr\/8VRPMsF62y2KZpCo=",
+      "hash": "sha256-JxzOCkqer+oCUg3IrRICb8wBw749ZTAME+KHTRtEcYI=",
       "url": "_framework\/StructAI.wasm"
     },
     {
@@ -113,7 +113,7 @@
       "url": "_framework\/System.Collections.Specialized.wasm"
     },
     {
-      "hash": "sha256-siAjYxIDY\/6KOB3tw+ipX9Z01q1Z1OXNtPoHqk9GU40=",
+      "hash": "sha256-au9y47RjZUDSvR7XgEkxRYnFuuGH9mNTISwtDvvia\/g=",
       "url": "_framework\/System.Collections.wasm"
     },
     {
@@ -169,7 +169,7 @@
       "url": "_framework\/System.ObjectModel.wasm"
     },
     {
-      "hash": "sha256-KJl9ByNYi9sVzCCv2+K+AL837eZmWjvtRAqm+vW74+s=",
+      "hash": "sha256-H9Ph0hUy0ZOqNuE6oScrp8+wl001LDsoy1MugN8\/Prs=",
       "url": "_framework\/System.Private.CoreLib.wasm"
     },
     {
@@ -185,7 +185,7 @@
       "url": "_framework\/System.Runtime.Serialization.Primitives.wasm"
     },
     {
-      "hash": "sha256-fHmq2zuw0ZijOfZNGkZ6exv29dz5Tg4l6Gn9ukbVfkc=",
+      "hash": "sha256-+cHKOLZRybOXCtzGBOZKd6mqgxp0vBFekObR0d+4OBw=",
       "url": "_framework\/System.Runtime.wasm"
     },
     {
@@ -197,7 +197,7 @@
       "url": "_framework\/System.Text.Json.wasm"
     },
     {
-      "hash": "sha256-w2us804ilA1h2XR8k1q6lFh6L3HdmgwYgeU31vuw1LU=",
+      "hash": "sha256-7ssVjzekdu3W7bOb9yoLvoRuuEH9W9nK3P2lgZTffgw=",
       "url": "_framework\/System.Text.RegularExpressions.wasm"
     },
     {
@@ -209,7 +209,7 @@
       "url": "_framework\/System.wasm"
     },
     {
-      "hash": "sha256-t8\/WbrRnDmYi2HgO7rTLe+UwESbzCmyJK+3O1WhFjT0=",
+      "hash": "sha256-QkpX\/5MWCmEE37hNOAZUm0keIZH+1dxf\/1ycurRRhTQ=",
       "url": "AppData\/metadata\/AppSettings.json"
     },
     {
@@ -231,6 +231,10 @@
     {
       "hash": "sha256-KDMbiOiFeAaN+Jt2z5qXaV\/CyrZ\/\/PEhMeZ97rEmfP8=",
       "url": "AppData\/metadata\/GroundFloorWizard.json"
+    },
+    {
+      "hash": "sha256-WUruog8wIQG0Sk5fXa1u5na4nfmtBJYauLbcsFs8\/gg=",
+      "url": "AppData\/metadata\/HframeWizard.json"
     },
     {
       "hash": "sha256-zK2truJyMH2Yf4fXmtrXImHOzn0975guIyD7ckeDE9s=",
@@ -273,6 +277,10 @@
       "url": "AppData\/models\/GroundFloor.json"
     },
     {
+      "hash": "sha256-DZ3zdcZZFkt5Laze+qS\/K6T4AAsgY\/O3Fx4sCPU2uSM=",
+      "url": "AppData\/models\/Hframe.json"
+    },
+    {
       "hash": "sha256-bzZ0re1WuEdrvoioZ2BZQSTNPTdjDCvcCkoibe31Ue0=",
       "url": "AppData\/models\/HouseGeometry.json"
     },
@@ -297,7 +305,7 @@
       "url": "AppData\/models\/StructAiNewProject.json"
     },
     {
-      "hash": "sha256-7biORLK\/+KbOzhh+fL0nOT66EWH3TgRKv5jNz8FC93w=",
+      "hash": "sha256-gwilLsLiT587H+4M7ezMiRda9mnUGwc5bZTHyBwU8Ls=",
       "url": "AppData\/wizards.json"
     },
     {
@@ -333,11 +341,11 @@
       "url": "icon-512.png"
     },
     {
-      "hash": "sha256-jMANTyNUFz2c90AaPnBgMuAsf9dbjOBYytKwLA0jAdk=",
+      "hash": "sha256-Un8U070Km2wlxWmo9Lj8V3Ll4JNdEffj5FwbE25O64c=",
       "url": "index.html"
     },
     {
-      "hash": "sha256-cbMi0d1t+RCqPgaUfcEdpd\/ZxMiDhfAZsxgDRs6vJ90=",
+      "hash": "sha256-FbwJrAihcULgVs1oYlkG7GsND1eV3pUC3BECAHHfE0k=",
       "url": "js\/dataFolder.js"
     },
     {
@@ -367,7 +375,11 @@
     {
       "hash": "sha256-enKgCMkYmCpfEcmg6Annbmc40VZ\/A6aYYSQjZfVn2cU=",
       "url": "sample-data\/weather.json"
+    },
+    {
+      "hash": "sha256-PWMFEeQ31wiUMCmODcoFIq\/hX2pPkD2721kqR7cQOJ8=",
+      "url": "StructAI.styles.css"
     }
   ],
-  "version": "tGMhfpQq"
+  "version": "jfT3uFfU"
 };
